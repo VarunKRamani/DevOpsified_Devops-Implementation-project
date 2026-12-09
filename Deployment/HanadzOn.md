@@ -22,6 +22,14 @@ After fix  -- run
 <img width="1901" height="691" alt="Screenshot 2026-12-02 152538" src="https://github.com/user-attachments/assets/2870e30a-63c5-4a96-9c01-be85c402eb74" />
 
 
+
+**Test 2 - new static commit and CI workflow**
+
+<img width="1163" height="578" alt="Screenshot 2026-12-08 150945" src="https://github.com/user-attachments/assets/ec114e51-b5c7-483e-99ca-f3f5e684c514" />
+
+<img width="1892" height="807" alt="Screenshot 2026-12-08 151044" src="https://github.com/user-attachments/assets/77a5aa40-4abc-4fc1-adaa-e2bb851ba7dc" />
+
+
 - Prerequisites installation --
 
 - AWS Configure --
