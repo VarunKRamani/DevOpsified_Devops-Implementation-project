@@ -31,16 +31,26 @@ After fix  -- run
 
 
 - Prerequisites installation --
+<img width="1237" height="347" alt="image" src="https://github.com/user-attachments/assets/e511941a-1d27-4540-b703-d78da4185a1b" />
 
 - AWS Configure --
-
-- CI setup --
+<img width="880" height="241" alt="image" src="https://github.com/user-attachments/assets/4bd915c6-9e79-4ae6-a75b-6d1ab1454f64" />
 
 - Cluster creation --
+Run `eksctl create cluster \
+  --name go-web-app-cluster \
+  --region us-east-2 \
+  --node-type t3.small \
+  --nodes 1 \
+  --nodes-min 1 \
+  --nodes-max 2`
 
+  
 - Nginx installation --
+run ` `
 
 - Helm chart installation --
+run ` `
 
 - CD(ArgoCD) Setup --
 
