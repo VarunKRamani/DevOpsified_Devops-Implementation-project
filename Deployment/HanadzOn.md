@@ -44,10 +44,13 @@ Run `eksctl create cluster \
   --nodes 1 \
   --nodes-min 1 \
   --nodes-max 2`
+<img width="1302" height="868" alt="Screenshot 2026-12-13 172914" src="https://github.com/user-attachments/assets/6936847e-e8ed-4908-be93-2f9b298c1a87" />
+<img width="1308" height="707" alt="Screenshot 2026-12-13 172930" src="https://github.com/user-attachments/assets/2bc7430e-65bf-4039-84b9-3e78e3aa38f2" />
 
   
 - Nginx installation --
 run ` `
+<img width="1310" height="582" alt="Screenshot 2026-12-13 173537" src="https://github.com/user-attachments/assets/5e34f2fb-9636-4268-a38b-fbb0f5c26401" />
 
 - Helm chart installation --
 run ` `
