@@ -55,30 +55,30 @@ run ` `
 <img width="1531" height="832" alt="Screenshot 2026-12-13 173906" src="https://github.com/user-attachments/assets/e6cc2343-9b40-454b-9d4e-0336d7f388a7" />
 
 - Helm chart installation --
-run ` `
+run `helm install go-web-app ./go-web-app-chart`
 <img width="1530" height="488" alt="Screenshot 2026-12-13 174404" src="https://github.com/user-attachments/assets/4acb814d-4de5-4ef8-b641-c5fe49657c78" />
 <img width="1456" height="451" alt="Screenshot 2026-12-13 175902" src="https://github.com/user-attachments/assets/a06e9a2b-a970-4534-b58e-79a956a569cd" />
 
-- CD(ArgoCD) Setup --
+- CD(ArgoCD) Setup -- Create namespace argocd, insatall ArgoCD and login to the application 
 <img width="1137" height="683" alt="Screenshot 2026-12-13 181648" src="https://github.com/user-attachments/assets/e365c117-c5ec-415b-aaf3-fd06dfa955bd" />
 <img width="1141" height="680" alt="Screenshot 2026-12-13 181701" src="https://github.com/user-attachments/assets/3f38bfb4-0862-4d6e-8157-66a84d3e3004" />
 <img width="1137" height="692" alt="Screenshot 2026-12-13 181759" src="https://github.com/user-attachments/assets/17248d35-c2d2-42ef-b9c0-961495204912" />
 <img width="1311" height="695" alt="Screenshot 2026-12-13 181945" src="https://github.com/user-attachments/assets/cdbeaf77-51ea-4637-ab10-b6f70372889e" />
+<img width="1592" height="621" alt="Screenshot 2026-12-13 192844" src="https://github.com/user-attachments/assets/6079cde5-93aa-47ac-9183-d752bd2ea72f" />
 <img width="1910" height="895" alt="Screenshot 2026-12-13 192512" src="https://github.com/user-attachments/assets/64297ea8-c257-4776-811a-e961eed3c80e" />
 <img width="1917" height="847" alt="Screenshot 2026-12-13 192852" src="https://github.com/user-attachments/assets/3e1b1bed-68f5-47b3-b822-f56d3dbe9ce8" />
 <img width="1462" height="405" alt="Screenshot 2026-12-13 193130" src="https://github.com/user-attachments/assets/f180bb09-2f20-4d71-979d-5ea27745aafd" />
 <img width="1485" height="792" alt="Screenshot 2026-12-13 193146" src="https://github.com/user-attachments/assets/60cf8794-69d5-42e7-8e82-df2133a2177c" />
-App Created--
+App Created - New app, set up the application with needed info (name, repo url, branch etc)
 <img width="550" height="491" alt="Screenshot 2026-12-13 193302" src="https://github.com/user-attachments/assets/ad65e637-f867-43cf-b7be-5ed936f330e5" />
 <img width="1917" height="896" alt="Screenshot 2026-12-13 193311" src="https://github.com/user-attachments/assets/f915b4de-5f8d-4768-9cf2-de16a3a49126" />
 <img width="1917" height="912" alt="Screenshot 2026-12-13 193333" src="https://github.com/user-attachments/assets/40ec2dea-20d1-4f38-93fc-da51a9f42a6b" />
 <img width="1917" height="1013" alt="Screenshot 2026-12-13 194102" src="https://github.com/user-attachments/assets/fb13d93d-2feb-43ec-b105-a47745e50ca4" />
 
-- Verification --
+- Verification -- Browsing the application once deployment is complete 
 <img width="1457" height="452" alt="Screenshot 2026-12-13 180146" src="https://github.com/user-attachments/assets/2e62d083-bd7f-46d2-8f1c-23eeb7d35ac2" />
 <img width="877" height="290" alt="Screenshot 2026-12-13 180535" src="https://github.com/user-attachments/assets/08fa7159-cb86-4cdd-9663-9da27b2c6b10" />
 <img width="1378" height="421" alt="Screenshot 2026-12-13 180806" src="https://github.com/user-attachments/assets/bee6e845-a615-49f5-9240-f3f005dc5ccf" />
-<img width="1592" height="621" alt="Screenshot 2026-12-13 192844" src="https://github.com/user-attachments/assets/6079cde5-93aa-47ac-9183-d752bd2ea72f" />
 <img width="1917" height="882" alt="Screenshot 2026-12-13 193346" src="https://github.com/user-attachments/assets/2c09663c-432e-4dbd-86e0-b40449a1a2eb" />
 <img width="1432" height="637" alt="Screenshot 2026-12-13 194043" src="https://github.com/user-attachments/assets/93263e4a-36c3-424c-bbf0-75f9fa1a7aca" />
 A change that is pushed --
@@ -96,4 +96,4 @@ CD deployment after the new image pushed and picking up from the values.yaml --
 Change Verified with proper CI/CD Integration --
 <img width="1910" height="872" alt="Screenshot 2026-12-13 195210" src="https://github.com/user-attachments/assets/eedc1f90-2b07-454a-89c9-f33c22ddc4f8" />
 
-- Teardown (AWS resource destruction/deletion) --
+- Teardown (AWS resource destruction/deletion) -- Uninstalling the helm cherts to stop the deployment, deletion of the EKS cluster and verifying from ui/cli `aws eks list-clusters --region us-east-2` for it to return `[]`.
