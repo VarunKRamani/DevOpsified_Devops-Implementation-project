@@ -53,7 +53,7 @@ Key Components:
 Process -- working -- advantages of using it. 
 ___________________
 
-What happens when we run `helm install go-web-app ./go-web-app-chart` --> EXP---------------- needed
+- What happens when we run `helm install go-web-app ./go-web-app-chart`: Deployes a new release named `go-web-app` on the active kubernetes cluster using the local chart at `./go-web-app-chart`. Helm reads `Chart.yaml`, `values.yaml`, `templates/`, it takes the chart's default `values.yaml`, it evaluates the Go templates in `templates/` to produce concrete Kubernetes manifests. 
 
-What happens when we run `helm uninstall go-web-app` --> EXP------------------ needed.
+- What happens when we run `helm uninstall go-web-app` --> EXP------------------ needed.
 
