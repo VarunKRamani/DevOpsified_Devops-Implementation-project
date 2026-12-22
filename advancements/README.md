@@ -1,6 +1,6 @@
 # Planned Project Advancements:
 _____
-**IAC - Infrastructure As Code:**
+## **IAC - Infrastructure As Code:**
 Implementing IAC is will the first advancement for this project, for this we are using **OpenTofu**
 
 
@@ -30,13 +30,14 @@ Implementing IAC is will the first advancement for this project, for this we are
 - Verifying of deletion of the created s3 bucket.
 <img width="916" height="766" alt="Screenshot 2026-12-22 233523" src="https://github.com/user-attachments/assets/89ad8c15-556a-497a-805d-90fcf0518b41" />
 
+### As mention this was a **demo to understand working of Opentofu**, We will implement this for the **EKS cluster** creation for the project 
 ___________
 
-Gateway API
+## Gateway API
 ___________
-DEVSECOPS
+## DEVSECOPS
 ___________
-Observability
+## Observability
 
 
 
