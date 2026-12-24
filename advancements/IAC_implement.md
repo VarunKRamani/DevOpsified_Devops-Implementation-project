@@ -144,15 +144,8 @@ resource "aws_eks_node_group" "default" {
   ]
 }
 ```
+______________
+## HandzOn
 
-___________
-
-## Gateway API
-___________
-## DEVSECOPS
-___________
-## Observability
-
-
-
+EXP--------
 
