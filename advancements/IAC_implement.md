@@ -146,6 +146,37 @@ resource "aws_eks_node_group" "default" {
 ```
 ______________
 ## HandzOn
+Cluster creation through opentofu and the created .tf file 
+`tofu init`, `tofu validate`, `tofu plan` and `tofu apply` 
+<img width="1320" height="573" alt="Screenshot 2026-12-25 135920" src="https://github.com/user-attachments/assets/aa44ce1b-2b80-4cb5-af0d-706853a7a346" />
 
-EXP--------
+<img width="717" height="67" alt="Screenshot 2026-12-25 144029" src="https://github.com/user-attachments/assets/01b2afa3-0f15-4921-a90b-f05b434b6852" />
+
+<img width="1331" height="566" alt="Screenshot 2026-12-25 135929" src="https://github.com/user-attachments/assets/fe1475e1-a44b-459c-a7a3-b42736decf4c" />
+
+<img width="1337" height="568" alt="Screenshot 2026-12-25 143932" src="https://github.com/user-attachments/assets/921b90b2-dcff-4f1d-a19c-c4b3167be71e" />
+
+<img width="1342" height="727" alt="Screenshot 2026-12-25 144119" src="https://github.com/user-attachments/assets/ac493958-4f5f-4970-b6b8-7abf6c490ded" />
+
+<img width="946" height="528" alt="Screenshot 2026-12-25 145009" src="https://github.com/user-attachments/assets/daef59e8-c82e-4159-9802-ed7b5c09ba3b" />
+
+<img width="978" height="655" alt="Screenshot 2026-12-25 145455" src="https://github.com/user-attachments/assets/28c92397-1a6c-408d-bdaf-47e3a542ddfa" />
+
+______
+Verification: 
+<img width="998" height="160" alt="Screenshot 2026-12-25 145948" src="https://github.com/user-attachments/assets/42cae322-ff4d-437a-b0bd-24a94b308a92" />
+
+______
+Deletion: 
+<img width="1061" height="616" alt="Screenshot 2026-12-25 150106" src="https://github.com/user-attachments/assets/746bff21-9223-402e-be21-0dfff0db8c35" />
+
+<img width="1331" height="615" alt="Screenshot 2026-12-25 151018" src="https://github.com/user-attachments/assets/907992d3-4a8a-4cd9-8e39-6a207935a9c6" />
+
+<img width="1035" height="626" alt="Screenshot 2026-12-25 151131" src="https://github.com/user-attachments/assets/8056c419-e8e8-4735-8684-faf405149074" />
+
+______
+Verifying the cluster Deletion:
+<img width="1327" height="612" alt="Screenshot 2026-12-25 151249" src="https://github.com/user-attachments/assets/7b899c69-f52d-4365-948f-e2f11b25468c" />
+
+
 
