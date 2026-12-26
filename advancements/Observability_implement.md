@@ -9,6 +9,22 @@ System (Application + Infrastructure + Networking). It’s like having a detaile
 - Let's say, out of 1000 api calls/requests, how many were success/failure ?, if failed it will help understand why did the request fail, in that part of the application is the request failing.
 
 
+**The Three Pillars of Observabilities are:**
+- Metrix
+- Logging
+- Traces
+
+<img width="1280" height="1664" alt="Introduction-to-Observability" src="https://github.com/user-attachments/assets/cfbb0dfe-cbf3-44c0-8659-5582917a71cf" />
+
+
+
+
+
+
+
+
+
+
 
 
 Tools and Implementation: 
