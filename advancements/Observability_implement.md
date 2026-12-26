@@ -1,6 +1,15 @@
 # Observability
 
-Understanding : ------------
+**Understanding Observability :** 
+Observability setup help us get info about the internal state of a system. 
+System (Application + Infrastructure + Networking). It’s like having a detailed map and tools requried to explore and diagnose issues. Also help understand why is a system in that particular state. Can also help fixing these issues. 
+
+**Ex:** -  With Observability we can se -> What's the disk utilization on a particular Node Over the Kubernetes cluster in last 24 hours. Cause we need to understand if the disk utilization is 100% at any point of time? or is the disk under utilized?   
+- CPU utilization of a particular node in Kubernetes cluster. Same with the memory, memory leak.
+- Let's say, out of 1000 api calls/requests, how many were success/failure ?, if failed it will help understand why did the request fail, in that part of the application is the request failing.
+
+
+
 
 Tools and Implementation: 
 EXP--------------
